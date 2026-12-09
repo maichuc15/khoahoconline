@@ -95,6 +95,7 @@ a.tl{display:block;color:inherit}.card h3 a.tl:hover{color:var(--brand)}.crumb{d
         <button class="btn" id="cartBtn" aria-expanded="false" aria-label="Giỏ hàng">Giỏ hàng</button><b id="cnt">0</b>
         <div class="cartbox" id="cartBox"><ul id="cartList"></ul><div class="tot"><span>Tổng</span><span id="cartTot">0đ</span></div><button class="buy" id="chk" style="width:100%;margin-top:10px;min-height:44px">Thanh toán</button></div>
       </div>
+      <button class="btn" id="signin">Đăng nhập</button>
       <button class="btn" id="login">Đăng ký</button>
     </div>
   </div>
@@ -191,7 +192,8 @@ if(b.classList.contains("addc")){cart.push({n:b.dataset.n,p:+b.dataset.p});rende
 if(b.id==="more"){state.shown+=6;renderDocs();return}
 if(b.id==="cartBtn"||b.id==="fab"){var o=document.getElementById("cartBox").classList.toggle("open");b.setAttribute("aria-expanded",o);return}
 if(b.id==="buynow"){buyNow(b.dataset.s);return}
-if(b.id==="login"){loginView();return}
+if(b.id==="signin"){AM="in";loginView();return}
+if(b.id==="login"){if(!user)AM="reg";loginView();return}
 if(b.id==="chk"){checkoutView();return}
 if(b.id==="lsave"){saveLogin();return}
 if(b.id==="cok"){placeOrder();return}
@@ -220,7 +222,7 @@ function apiPost(o){if(!CFG.api)return;try{fetch(CFG.api,{method:"POST",headers:
 function sendOrder(code,u,items,t){if(!CFG.api)return;try{fetch(CFG.api,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({type:"order",code:code,name:u.name,email:u.email,items:items.map(function(c){return{n:c.n,p:c.p}}),total:t})}).catch(function(){})}catch(x){}}
 try{user=JSON.parse(localStorage.getItem("hls_user")||"null");if(user&&!user.id)user=null}catch(x){}
 function saveUser(u){user=u;try{if(u)localStorage.setItem("hls_user",JSON.stringify(u));else localStorage.removeItem("hls_user")}catch(x){}paintUser()}
-function paintUser(){document.getElementById("login").textContent=user?"Chào, "+String(user.name||user.email.split("@")[0]).slice(0,12):"Đăng ký"}
+function paintUser(){document.getElementById("login").textContent=user?"Chào, "+String(user.name||user.email.split("@")[0]).slice(0,12):"Đăng ký";var si=document.getElementById("signin");if(si)si.style.display=user?"none":""}
 var ov=document.getElementById("ov");
 function openM(t,h){document.getElementById("dt").textContent=t;var d=document.getElementById("db");d.innerHTML=h;ov.hidden=false;var f=d.querySelector("input,button");if(f)f.focus()}
 function closeM(){ov.hidden=true}
