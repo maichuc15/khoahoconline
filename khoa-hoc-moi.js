@@ -10,6 +10,98 @@
  */
 window.NEWCOURSES = [
   {
+    slug: "finpeace-dau-tu-sideway",
+    name: "FinPeace – Đầu tư trong thị trường sideway",
+    cat: "Chứng khoán",
+    price: 99000,
+    meta: "Khóa học · 2 buổi",
+    img: "img/FinPeace-dau-tu-sideway-fhd.webp",
+    desc: "Khóa học Giao dịch trong Sideway do giảng viên Nguyễn Tuấn Anh (Founder FinPeace, 16 năm kinh nghiệm trading chứng khoán, Cựu Giám đốc khối Dịch vụ Đầu tư và Quản lý Tài sản VNDIRECT) cùng chuyên gia Phân tích Kỹ thuật Vũ Mạnh Thế giảng dạy. Trang bị đầy đủ kiến thức, kỹ thuật và các chỉ số nền tảng giúp xác định đúng điểm mua - bán, ngưỡng mục tiêu, chốt lời và dừng lỗ trong thị trường đi ngang (chiếm 70–80% thời gian).",
+    mods: [
+      "Cách xác định vùng sideway",
+      "Cách chọn cổ phiếu khi sideway",
+      "Chỉ số sức mạnh thị trường RSI",
+      "Mối liên hệ RSI & giá",
+      "Ứng dụng phân kỳ tăng giá",
+      "Fibonacci & ứng dụng",
+      "Kháng cự và hỗ trợ",
+      "Các trường hợp sideway mở rộng",
+      "Nguyên tắc giao dịch trong sideway"
+    ]
+  },
+  {
+    slug: "hieu-tv-chung-khoan-cho-nguoi-moi",
+    name: "Đầu tư chứng khoán cho người mới bắt đầu – Hiếu TV",
+    cat: "Chứng khoán",
+    price: 99000,
+    meta: "Khóa học · Cơ bản",
+    img: "img/Hieu-TV-chung-khoan-fhd.webp",
+    desc: "Khóa học dành riêng cho người hoàn toàn chưa biết gì về thị trường chứng khoán, đi từ những khái niệm căn bản nhất đến khi tự tin ra quyết định đầu tư dựa trên kiến thức của chính mình. Đặc biệt đi sâu vào chiến lược đầu tư Passive Investing phù hợp với người bận rộn, an toàn và hiệu quả lâu dài.",
+    mods: [
+      "Từ không biết gì đến tự tin đầu tư: đi từ khái niệm căn bản đến tự ra quyết định đầu tư",
+      "Hiểu rõ những khái niệm quan trọng và cách thị trường chứng khoán vận hành từ gốc rễ",
+      "Hiểu tường tận chiến lược đầu tư thụ động Passive Investing dành cho người bận rộn"
+    ]
+  },
+  {
+    slug: "lam-minh-chanh-co-phieu-dai-han",
+    name: "Đầu tư cổ phiếu dài hạn – thầy Lâm Minh Chánh",
+    cat: "Chứng khoán",
+    price: 99000,
+    meta: "Khóa học · 12 buổi",
+    img: "img/Lam-Minh-Chanh-co-phieu-dai-han-fhd.webp",
+    desc: "Khóa học Phương pháp Đầu Tư Cổ Phiếu Dài Hạn Đạt Tỷ Suất Lợi Nhuận Cao của thầy Lâm Minh Chánh gồm 12 buổi học bài bản (hơn 300 video bài giảng kèm tài liệu), bao quát toàn bộ kiến thức từ tài chính cá nhân, đọc báo cáo tài chính, phân tích chỉ số đến định giá doanh nghiệp và ngân hàng.",
+    mods: [
+      "Buổi 1: Tài chính cá nhân, các nguyên tắc và công cụ đầu tư",
+      "Buổi 2: Chứng khoán, thị trường chứng khoán, các phương pháp đầu tư ngắn hạn vs dài hạn",
+      "Buổi 3: Cổ phiếu vs Trái phiếu, vốn chủ sở hữu vs vốn nợ, đọc hiểu Bảng cân đối kế toán",
+      "Buổi 4: Báo cáo kết quả hoạt động kinh doanh và Báo cáo lưu chuyển tiền tệ",
+      "Buổi 5: Chỉ số khả năng thanh toán ngắn/dài hạn và hiệu quả quản lý tài sản",
+      "Buổi 6: Chỉ số khả năng sinh lợi và giá trị thị trường",
+      "Buổi 7: Cách tính tỷ suất lợi nhuận các công cụ đầu tư, cổ phiếu và giá đóng cửa điều chỉnh",
+      "Buổi 8: Các loại rủi ro, độ lệch chuẩn và phương pháp danh mục đầu tư (25 cổ phiếu thần thánh)",
+      "Buổi 9: Định giá doanh nghiệp (ước tính chi phí, định giá tài sản, so sánh tương quan, DCF)",
+      "Buổi 10: Dòng tiền tự do, các chỉ số tính giá trị nội tại và thực hành định giá 5 doanh nghiệp",
+      "Buổi 11: Phương pháp định giá ngân hàng, cổ phiếu tài chính và thực hành 5 ngân hàng",
+      "Buổi 12: Ôn tập hệ thống hóa bài giảng và học viên trình bày danh mục đầu tư thực tế"
+    ]
+  },
+  {
+    slug: "combo-2-khoa-nguyen-toai",
+    name: "Combo 2 khóa chứng khoán – Nguyễn Toại",
+    cat: "Chứng khoán",
+    price: 149000,
+    meta: "2 khóa học",
+    img: "img/Nguyen-Toai-combo-2-khoa-fhd.webp",
+    desc: "Combo gồm 2 khóa: (1) Phân Tích Kỹ Thuật VPS và (2) Nguyễn Toại thực chiến. Trang bị nguyên lý phân tích kỹ thuật từ cơ bản đến chuyên sâu, biểu đồ nến Nhật, các chỉ báo phổ biến cùng nguyên tắc, tư duy, cách đặt lệnh và phương pháp giao dịch thực chiến trên thị trường chứng khoán.",
+    mods: [
+      "1. Phân Tích Kỹ Thuật VPS – Nguyên lý từ cơ bản đến chuyên sâu, biểu đồ nến Nhật & PTKT ứng dụng",
+      "2. Nguyễn Toại thực chiến – Nguyên tắc, tư duy trên TTCK, cách đặt lệnh và phương pháp trade",
+      "Hiểu bản chất thị trường và cách đọc hành động giá",
+      "Làm chủ các công cụ kỹ thuật: MA, MACD, Bollinger Bands, Ichimoku, Elliott",
+      "Xác định xu hướng, điểm mua – bán, vùng rủi ro và quản lý vốn, tâm lý giao dịch"
+    ],
+    fit: "Người mới bắt đầu đầu tư chứng khoán, nhà đầu tư muốn hiểu sâu về phân tích kỹ thuật, và trader muốn cải thiện khả năng đọc biểu đồ."
+  },
+  {
+    slug: "tai-chinh-ca-nhan-lam-minh-chanh",
+    name: "Khoá học online Tài chính cá nhân của Thầy Lâm Minh Chánh",
+    cat: "Chứng khoán",
+    price: 99000,
+    meta: "Khóa học · Từ A–Z",
+    img: "img/Tai-chinh-ca-nhan-Lam-Minh-Chanh-fhd.webp",
+    desc: "Khóa học online Tài Chính Cá Nhân dành cho người Việt Nam gồm toàn bộ nội dung từ A đến Z: kiếm tiền, tiết kiệm, bảo vệ tiền, đầu tư tiền và lãi suất kép để hướng tới An toàn – Đảm bảo – Độc lập – Tự do tài chính.",
+    mods: [
+      "Cách thức quản trị tài chính cá nhân và lộ trình An toàn → Đảm bảo → Độc lập → Tự do tài chính",
+      "Cách kiếm tiền với hết tiềm năng và năng suất",
+      "Nguyên tắc tiết kiệm trước khi sử dụng và phân bổ các quỹ",
+      "Vay tiền – con dao 2 lưỡi: tính đúng lãi suất, bản chất vay tiêu dùng, bài toán vay mua nhà",
+      "Bảo vệ tiền và đầu tư tiền: phân bổ danh mục an toàn, tính tỷ suất sinh lợi",
+      "Tận dụng sức mạnh Lãi suất kép – kỳ quan thứ 8 của thế giới"
+    ],
+    fit: "Người làm công, freelancer, chủ doanh nghiệp, nhà đầu tư và tất cả mọi người quan tâm đến quản trị tài chính cá nhân."
+  },
+  {
     slug: "combo-10-khoa-acca",
     name: "Combo 10 khoá học của ACCA",
     cat: "Combo",
