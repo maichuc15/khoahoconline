@@ -1,75 +1,355 @@
-// Danh sách 5 khóa học Forex mới (định dạng chuẩn để cập nhật lên web / GitHub)
-// Lưu ý: Kiểm tra lại tên file ảnh (.webp/.jpg) cho khớp với thư mục ảnh trên repo của bạn.
-
-const khoaHocMoi = [
+// Học Liệu Số – Danh sách đầy đủ 20 khóa học cập nhật (window.NEWCOURSES)
+// Tương thích trực tiếp với index.html (kéo thả ghi đè file khoa-hoc-moi.js trên GitHub).
+window.NEWCOURSES = [
   {
-    id: "minvest-2024",
-    title: "Minvest 2024 – Forex cơ bản và xác định điểm vào lệnh",
-    category: "Forex",
-    price: 149000,
-    image: "minvest-2024.webp",
-    summary: "Lộ trình học Forex từ cơ bản đến cách xác định điểm vào lệnh rõ ràng và quản trị rủi ro.",
-    highlights: [
-      "Nắm vững kiến thức nền tảng Forex cho người mới bắt đầu.",
-      "Hướng dẫn đọc biểu đồ, phân tích kỹ thuật và xác định điểm vào lệnh tối ưu.",
-      "Xây dựng tư duy quản trị rủi ro và kỷ luật giao dịch bền vững."
+    "slug": "tu-do-tai-chinh-5-0-minh-xin-chao",
+    "name": "Tự Do Tài Chính 5.0 – Minh Xin Chào",
+    "cat": "Tài chính cá nhân",
+    "price": 99000,
+    "meta": "Khóa học · Tài chính",
+    "img": "img/Minh-Xin-Chao-Tu-do-tai-chinh-5-0-fhd.webp",
+    "desc": "Khóa học Tự Do Tài Chính 5.0 mới nhất hướng dẫn toàn diện về quản lý tài chính cá nhân và các khía cạnh liên quan đến tự do tài chính, dành cho người chưa có kế hoạch tài chính cho tương lai hoặc đi làm mãi mà vẫn bế tắc.",
+    "mods": [
+      "Hướng dẫn cách quản lý tiền hiệu quả nhất.",
+      "Biết cách đầu tư để khiến tiền đẻ ra thêm tiền một cách hoàn toàn thụ động.",
+      "Tìm hiểu cách quản lý chi tiêu và tiết kiệm thu nhập mỗi tháng.",
+      "Tìm hiểu kiến thức đầu tư và các yếu tố cần cân nhắc khi lựa chọn hình thức đầu tư.",
+      "Hướng dẫn lộ trình bền vững nhất để có thể đạt được tự do tài chính."
     ]
   },
   {
-    id: "alden-nguyen-trade-coin-2023",
-    title: "Đầu tư Trade Coin 2023 – Alden Nguyễn",
-    category: "Forex",
-    price: 149000,
-    image: "alden-nguyen-2023.webp",
-    summary: "Trang bị kỹ năng giao dịch thực chiến, đọc cấu trúc thị trường và tối ưu lợi nhuận từ Alden Nguyễn.",
-    highlights: [
-      "Phân tích biểu đồ, kết hợp các công cụ kỹ thuật như RSI và quản lý vốn hiệu quả.",
-      "Rèn luyện tâm lý giao dịch vững vàng khi tham gia thị trường biến động mạnh.",
-      "Xây dựng hệ thống giao dịch rõ ràng và kỷ luật."
+    "slug": "quan-ly-tai-chinh-ca-nhan-2026-lam-tuan",
+    "name": "Quản lý tài chính cá nhân 2026 – Mr. Lâm Tuấn",
+    "cat": "Tài chính cá nhân",
+    "price": 149000,
+    "meta": "Khóa học · Tài chính",
+    "img": "img/Lam-Tuan-Tai-chinh-ca-nhan-2026-fhd.webp",
+    "desc": "Trang bị kiến thức và công cụ để tự chủ tài chính với chiến lược “Đầu Tư Vô Hạn”, tự tạo công thức quản lý tài chính cá nhân riêng với “Beta Investment” và “Main Character” thay vì bó buộc vào khuôn mẫu cũ (6 hũ, 50/30/20, công thức 4%…).",
+    "mods": [
+      "Hiểu rõ vì sao đi làm nhiều năm nhưng tài khoản vẫn không dư.",
+      "Xây dựng hệ thống quản lý tài chính cá nhân rõ ràng – đơn giản – dễ áp dụng.",
+      "Biết phân bổ thu nhập mà không phải cắt giảm quá nhiều chi tiêu.",
+      "Tạo quỹ dự phòng 3–6 tháng đúng chuẩn người trưởng thành.",
+      "Nắm các nguyên tắc đầu tư nhỏ an toàn, phù hợp thu nhập 10–30 triệu.",
+      "Hiểu cách để 200 triệu không nằm im mà tăng trưởng đều.",
+      "Nắm tư duy tài chính giúp sống thoải mái hơn, không áp lực tiền bạc.",
+      "Biết cách kiểm soát chi tiêu vô hình (bạc sỉu sáng, bánh mì tiện đường, bún bò full topping, Grab mưa gió…)."
+    ],
+    "sections": [
+      {
+        "title": "Lộ trình 6 bước lập kế hoạch tài chính cá nhân",
+        "items": [
+          "01. Đánh giá tình hình tài chính hiện tại.",
+          "02. Xác định mục tiêu tài chính cá nhân.",
+          "03. Lập ngân sách chi tiêu.",
+          "04. Xây dựng quỹ dự phòng khẩn cấp.",
+          "05. Đầu tư và tiết kiệm.",
+          "06. Theo dõi và điều chỉnh kế hoạch."
+        ]
+      }
+    ],
+    "fit": [
+      "Người muốn thoát khỏi áp lực tiền bạc.",
+      "Người đi làm thu nhập ổn nhưng không tích lũy được.",
+      "Người mới bắt đầu tìm hiểu đầu tư.",
+      "Người muốn tạo thêm nguồn thu nhập thụ động.",
+      "Nhà đầu tư muốn tối ưu danh mục tài sản."
     ]
   },
   {
-    id: "hoa-than-master-trade-gold",
-    title: "Master Trade Gold – Hòa Thân Trading",
-    category: "Forex",
-    price: 99000,
-    image: "hoa-than-master-trade-gold.webp",
-    summary: "Khóa học thực chiến chuyên sâu về giao dịch Vàng (Gold/XAUUSD) từ Hòa Thân Trading.",
-    highlights: [
-      "Hiểu rõ đặc tính biến động và cách đọc biểu đồ thị trường Vàng.",
-      "Xác định điểm vào lệnh, cắt lỗ và chốt lời rõ ràng.",
-      "Tối ưu lợi nhuận đi kèm quản trị rủi ro chặt chẽ."
+    "slug": "wyckoff-logic-phan-lan",
+    "name": "Phân tích kỹ thuật cao cấp WYCKOFF LOGIC – Phan Lan",
+    "cat": "Forex",
+    "price": 99000,
+    "meta": "Khóa học · Wyckoff",
+    "img": "img/Phan-Lan-Wyckoff-Logic-fhd.webp",
+    "desc": "Khóa Phân Tích Kỹ Thuật Cao Cấp Trong Đầu Tư Bằng Wyckoff Logic của Phan Lan.",
+    "mods": [
+      "Giúp trader có những bước tiếp cận đầu tiên với phương pháp Wyckoff một cách dễ hiểu nhất, hiểu rõ bản chất và giá trị cốt lõi để có niềm tin khi áp dụng.",
+      "Bổ sung nhiều kiến thức quan trọng, củng cố nền tảng vững chắc nhất để dễ dàng hiểu những phần nâng cao về sau."
     ]
   },
   {
-    id: "dominik-trading-2024-smc",
-    title: "Dominik Trading 2024 – SMC và Trade Forex thực chiến",
-    category: "Forex",
-    price: 149000,
-    image: "dominik-trading-2024.webp",
-    summary: "Ứng dụng phương pháp Smart Money Concepts (SMC) vào giao dịch Forex thực chiến.",
-    highlights: [
-      "Tiếp cận tư duy dòng tiền thông minh (SMC) trong phân tích kỹ thuật.",
-      "Thực hành xác định điểm vào lệnh sắc nét theo cấu trúc thị trường.",
-      "Quản lý vốn và làm chủ tâm lý giao dịch thực chiến."
+    "slug": "minvest-2024",
+    "name": "Minvest 2024 – Forex cơ bản và xác định điểm vào lệnh",
+    "cat": "Forex",
+    "price": 149000,
+    "meta": "12 video · Kèm slide",
+    "img": "img/Minvest-2024-Forex-fhd.webp",
+    "desc": "Nội dung gồm 12 video bài giảng chất lượng kèm theo slide khóa học, giúp bạn nhập môn Forex nhanh gọn và thực chiến trên biểu đồ.",
+    "mods": [
+      "Nhập môn Forex, hiểu về kiến thức cơ bản thật nhanh gọn.",
+      "Tiếp cận thị trường, học các chỉ báo và cấu trúc cần thiết cho Trading.",
+      "Áp dụng các chỉ báo để tìm điểm vào lệnh với xác suất thắng cao hơn.",
+      "Hướng dẫn quản lý vốn và tâm lý giao dịch trong lúc trading.",
+      "Backtest và thực chiến trên biểu đồ."
     ]
   },
   {
-    id: "medio-price-action-master",
-    title: "Medio – Price Action Master (khóa chuyên sâu)",
-    category: "Forex",
-    price: 99000,
-    image: "medio-price-action-master.webp",
-    summary: "Khóa học chuyên sâu về phương pháp hành động giá (Price Action) từ Medio.",
-    highlights: [
-      "Nắm vững bản chất hành động giá và cấu trúc thị trường.",
-      "Đọc biểu đồ nến hiệu quả để tìm điểm vào lệnh có xác suất cao.",
-      "Xây dựng kế hoạch giao dịch nhất quán và bền vững."
+    "slug": "alden-nguyen-trade-coin-2023",
+    "name": "Đầu tư Trade Coin 2023 – Alden Nguyễn",
+    "cat": "Forex",
+    "price": 149000,
+    "meta": "65 video · Tài liệu RSI",
+    "img": "img/Alden-Trade-Coin-2023-fhd.webp",
+    "desc": "Khóa học Đầu tư Trade Coin 2023 – Alden Nguyễn giúp bạn xây dựng tư duy về nghề Trader một cách chuyên nghiệp và học chuyên sâu về phân tích kỹ thuật, đặc biệt là phương pháp RSI.",
+    "mods": [
+      "Xây dựng tư duy Trader chuyên nghiệp.",
+      "Học chuyên sâu về phân tích kỹ thuật và áp dụng phương pháp RSI.",
+      "Lộ trình từ cơ bản nhất đến giao dịch thành thạo với 65 video bài giảng và tài liệu RSI độc quyền."
     ]
+  },
+  {
+    "slug": "hoa-than-master-trade-gold",
+    "name": "Master Trade Gold – Hòa Thân Trading",
+    "cat": "Forex",
+    "price": 99000,
+    "meta": "3 buổi thực chiến",
+    "img": "img/Hoa-Than-Master-Trade-Gold-fhd.webp",
+    "desc": "Khóa học Hòa Thân Trading | Master Trade Gold 2023 là chương trình huấn luyện chuyên sâu trong 3 buổi thực chiến trực tiếp, giúp làm chủ phương pháp giao dịch trên thị trường vàng.",
+    "mods": [
+      "Tư duy đúng đắn về trade vàng: hiểu rõ tầm nhìn và định hướng giao dịch.",
+      "Quản trị rủi ro và nguồn vốn hiệu quả để tối ưu lợi nhuận và giảm thiểu thua lỗ.",
+      "Kỹ thuật vào lệnh và quản lý lệnh: tìm điểm vào lệnh tối ưu và kiểm soát giao dịch.",
+      "Phát triển kỹ năng chốt lời và trailing stop.",
+      "Thành thạo phương pháp giao dịch thực chiến và hiệu quả."
+    ],
+    "fit": [
+      "Nhà đầu tư mới muốn học trade vàng hiệu quả.",
+      "Nhà giao dịch trung cấp muốn nâng cao kỹ năng quản trị vốn và rủi ro.",
+      "Cá nhân muốn tăng thu nhập từ thị trường giao dịch."
+    ]
+  },
+  {
+    "slug": "dominik-trading-2024-smc",
+    "name": "Dominik Trading 2024 – SMC và Trade Forex thực chiến",
+    "cat": "Forex",
+    "price": 149000,
+    "meta": "Khóa học · SMC thực chiến",
+    "img": "img/Dominik-Trading-2024-fhd.webp",
+    "desc": "Hiểu sâu phương pháp Smart Money Concept (SMC) và áp dụng vào hệ thống giao dịch Forex thực chiến, quản lý vốn bài bản và làm chủ tâm lý giao dịch.",
+    "mods": [
+      "Nắm rõ cấu trúc thị trường, cung – cầu, thanh khoản và chuyển động giá trên nhiều khung thời gian.",
+      "Giao dịch theo hệ thống thực chiến: áp dụng Liquidity, Order Block, Imbalance, BOS, CHoCH vào điểm vào lệnh cụ thể.",
+      "Quản lý vốn bài bản: tối ưu tỷ lệ RR (Risk : Reward), kiểm soát drawdown và tăng trưởng tài khoản ổn định.",
+      "Làm chủ tâm lý giao dịch: loại bỏ FOMO, giao dịch theo kế hoạch thay vì cảm xúc."
+    ]
+  },
+  {
+    "slug": "medio-price-action-master",
+    "name": "Medio – Price Action Master (khóa chuyên sâu)",
+    "cat": "Forex",
+    "price": 99000,
+    "meta": "Khóa học · Chuyên sâu",
+    "img": "img/Medio-Price-Action-Master-fhd.webp",
+    "desc": "Khóa học gồm các bài học từ cơ bản đến chuyên sâu về giao dịch theo phương pháp Price Action (Hành động giá), được thiết kế để cả người mới bắt đầu cũng có thể học và giao dịch.",
+    "mods": [
+      "Nắm vững kiến thức phân tích kỹ thuật theo phương pháp Price Action từ cơ bản đến chuyên sâu.",
+      "Cập nhật các nội dung về tâm lý giao dịch, quản lý vốn – rủi ro trong Trading.",
+      "Hiểu bản chất vận động của bất cứ thị trường cung cầu nào."
+    ]
+  },
+  {
+    "slug": "finpeace-dau-tu-sideway",
+    "name": "FinPeace – Đầu tư trong thị trường sideway",
+    "cat": "Chứng khoán",
+    "price": 99000,
+    "meta": "Khóa học · 2 buổi",
+    "img": "img/FinPeace-dau-tu-sideway-fhd.webp",
+    "desc": "Khóa học Giao dịch trong Sideway do giảng viên Nguyễn Tuấn Anh (Founder FinPeace, 16 năm kinh nghiệm trading chứng khoán, Cựu Giám đốc khối Dịch vụ Đầu tư và Quản lý Tài sản VNDIRECT) cùng chuyên gia Phân tích Kỹ thuật Vũ Mạnh Thế giảng dạy. Trang bị đầy đủ kiến thức, kỹ thuật và các chỉ số nền tảng giúp xác định đúng điểm mua - bán, ngưỡng mục tiêu, chốt lời và dừng lỗ trong thị trường đi ngang (chiếm 70–80% thời gian).",
+    "mods": [
+      "Cách xác định vùng sideway.",
+      "Cách chọn cổ phiếu khi sideway.",
+      "Chỉ số sức mạnh thị trường RSI và mối liên hệ RSI & giá.",
+      "Ứng dụng phân kỳ tăng giá.",
+      "Fibonacci & ứng dụng.",
+      "Kháng cự và hỗ trợ.",
+      "Các trường hợp sideway mở rộng.",
+      "Nguyên tắc giao dịch trong sideway."
+    ]
+  },
+  {
+    "slug": "hieu-tv-chung-khoan-cho-nguoi-moi",
+    "name": "Đầu tư chứng khoán cho người mới bắt đầu – Hiếu TV",
+    "cat": "Chứng khoán",
+    "price": 99000,
+    "meta": "Khóa học · Cơ bản",
+    "img": "img/Hieu-TV-chung-khoan-fhd.webp",
+    "desc": "Khóa học dành riêng cho người hoàn toàn chưa biết gì về thị trường chứng khoán, đi từ những khái niệm căn bản nhất đến khi tự tin ra quyết định đầu tư dựa trên kiến thức của chính mình. Đặc biệt đi sâu vào chiến lược đầu tư Passive Investing phù hợp với người bận rộn, an toàn và hiệu quả lâu dài.",
+    "mods": [
+      "Từ không biết gì đến tự tin ra quyết định đầu tư dựa trên kiến thức của chính mình.",
+      "Hệ thống lại các khái niệm quan trọng và cách hoạt động của thị trường chứng khoán dễ hiểu từ gốc rễ.",
+      "Hiểu tường tận chiến lược đầu tư Passive Investing cho người bận rộn và đầu tư dài hạn."
+    ]
+  },
+  {
+    "slug": "lam-minh-chanh-co-phieu-dai-han",
+    "name": "Đầu tư cổ phiếu dài hạn – thầy Lâm Minh Chánh",
+    "cat": "Chứng khoán",
+    "price": 99000,
+    "meta": "Khóa học · 12 buổi",
+    "img": "img/Lam-Minh-Chanh-co-phieu-dai-han-fhd.webp",
+    "desc": "Khóa học Phương pháp Đầu Tư Cổ Phiếu Dài Hạn Đạt Tỷ Suất Lợi Nhuận Cao của thầy Lâm Minh Chánh gồm 12 buổi học bài bản (hơn 300 video bài giảng kèm tài liệu), bao quát toàn bộ kiến thức từ tài chính cá nhân, đọc báo cáo tài chính, phân tích chỉ số đến định giá doanh nghiệp và ngân hàng.",
+    "mods": [
+      "Buổi 1: Tài chính cá nhân, các nguyên tắc quan trọng và các công cụ đầu tư.",
+      "Buổi 2: Chứng khoán, thị trường chứng khoán, các phương pháp đầu tư ngắn hạn vs dài hạn.",
+      "Buổi 3: Cổ phiếu vs Trái phiếu, đọc và hiểu Bảng cân đối kế toán.",
+      "Buổi 4: Báo cáo kết quả hoạt động kinh doanh và Báo cáo lưu chuyển tiền tệ.",
+      "Buổi 5: Nhóm chỉ số thanh toán ngắn hạn, dài hạn và hiệu quả quản lý tài sản.",
+      "Buổi 6: Nhóm chỉ số đo lường khả năng sinh lợi và giá trị thị trường.",
+      "Buổi 7: Cách tính tỷ suất lợi nhuận, giá đóng cửa điều chỉnh (khái niệm, cách tính và cách tải).",
+      "Buổi 8: Các loại rủi ro, độ lệch chuẩn và phương pháp danh mục đầu tư.",
+      "Buổi 9: Định giá doanh nghiệp (ước tính chi phí, tài sản, so sánh tương quan, chiết khấu dòng tiền).",
+      "Buổi 10: Dòng tiền tự do, các chỉ số giá trị nội tại và thực hành tính giá trị nội tại 5 doanh nghiệp.",
+      "Buổi 11: Phương pháp định giá ngân hàng, cổ phiếu tài chính và thực hành tính giá trị nội tại 5 ngân hàng.",
+      "Buổi 12: Ôn tập, hệ thống hóa bài giảng và học viên trình bày danh mục đầu tư thực tế."
+    ]
+  },
+  {
+    "slug": "combo-2-khoa-nguyen-toai",
+    "name": "Combo 2 khóa chứng khoán – Nguyễn Toại",
+    "cat": "Chứng khoán",
+    "price": 149000,
+    "meta": "2 khóa học",
+    "img": "img/Nguyen-Toai-combo-2-khoa-fhd.webp",
+    "desc": "Combo gồm 2 khóa: (1) Phân Tích Kỹ Thuật VPS và (2) Nguyễn Toại thực chiến. Trang bị nguyên lý phân tích kỹ thuật từ cơ bản đến chuyên sâu, biểu đồ nến Nhật, các chỉ báo phổ biến cùng nguyên tắc, tư duy, cách đặt lệnh và phương pháp giao dịch thực chiến trên thị trường chứng khoán.",
+    "mods": [
+      "Khóa 1: Phân Tích Kỹ Thuật VPS (nguyên lý từ cơ bản đến chuyên sâu, biểu đồ nến Nhật, PTKT ứng dụng).",
+      "Khóa 2: Nguyễn Toại thực chiến (nguyên tắc, tư duy, cách đặt lệnh, quy tắc phân tích giá và phương pháp trade).",
+      "Hiểu bản chất thị trường và cách đọc hành động giá.",
+      "Làm chủ các công cụ kỹ thuật: MA, MACD, Bollinger Bands, Ichimoku, Elliott.",
+      "Xác định xu hướng, điểm mua – bán, vùng rủi ro, quản lý vốn và kỷ luật."
+    ],
+    "fit": [
+      "Người mới bắt đầu đầu tư chứng khoán muốn xây dựng nền tảng phân tích vững chắc.",
+      "Nhà đầu tư đã có kinh nghiệm nhưng chưa hiểu sâu về kỹ thuật.",
+      "Trader muốn cải thiện khả năng đọc biểu đồ và ra quyết định tự tin."
+    ]
+  },
+  {
+    "slug": "tai-chinh-ca-nhan-lam-minh-chanh",
+    "name": "Khoá học online Tài chính cá nhân của Thầy Lâm Minh Chánh",
+    "cat": "Chứng khoán",
+    "price": 99000,
+    "meta": "Khóa học · Từ A–Z",
+    "img": "img/Tai-chinh-ca-nhan-Lam-Minh-Chanh-fhd.webp",
+    "desc": "Khóa học online Tài Chính Cá Nhân dành cho người Việt Nam gồm toàn bộ nội dung từ A đến Z: kiếm tiền, tiết kiệm, bảo vệ tiền, đầu tư tiền và lãi suất kép để hướng tới An toàn – Đảm bảo – Độc lập – Tự do tài chính.",
+    "mods": [
+      "Quản trị tài chính cá nhân và lộ trình: An toàn → Đảm bảo → Độc lập → Tự do tài chính.",
+      "Kiếm tiền với hết tiềm năng và năng suất khi còn có thể.",
+      "Tiết kiệm tiền đúng cách trước khi sử dụng và phân bổ về các quỹ.",
+      "Vay tiền – con dao 2 lưỡi: tính lãi suất, vay tiêu dùng, bài toán vay mua nhà và đầu tư.",
+      "Bảo vệ và đầu tư tiền, phân bổ tỷ trọng danh mục và tính tỷ suất sinh lợi.",
+      "Tận dụng sức mạnh lãi suất kép để tiền sinh sôi nảy nở."
+    ],
+    "fit": [
+      "Người làm công: quản lý, nhân viên.",
+      "Người làm tự do, freelancer.",
+      "Chủ doanh nghiệp và nhà đầu tư.",
+      "Mọi người quan tâm đến tiền bạc và tài chính."
+    ]
+  },
+  {
+    "slug": "combo-10-khoa-acca",
+    "name": "Combo 10 khoá học của ACCA",
+    "cat": "Combo",
+    "price": 399000,
+    "meta": "10 khóa học",
+    "img": "img/Combo-10-khoa-hoc-ACCA-fhd.webp",
+    "desc": "Trọn bộ 10 khóa học kế toán, kiểm toán, thuế và tài chính chuẩn ACCA & CFA từ nền tảng đến nâng cao.",
+    "mods": [
+      "Khóa Học Tài Chính CFA Level 1 2024 – SAPP.",
+      "Management Accounting (MA) ACCA – Kế toán quản trị F2.",
+      "Lập Báo Cáo Tài Chính Chuẩn IFRS Online – CertIFR.",
+      "Performance Management (PM) – Quản trị hiệu quả hoạt động F5.",
+      "Taxation – Thuế Việt Nam F6.",
+      "Lập Báo Cáo Tài Chính SAPP – Financial Reporting F7.",
+      "Quản trị tài chính – Financial Management ACCA.",
+      "Kiểm toán thực hành trên Excel Online – ACCA.",
+      "Financial Management (FM–F9) ACCA – Quản Trị Tài Chính cùng SAPP.",
+      "Kế toán tài chính – Financial Accounting (F3) ACCA."
+    ]
+  },
+  {
+    "slug": "combo-6-khoa-vietstock",
+    "name": "Combo 6 khóa đầu tư từ cơ bản đến nâng cao – Vietstock",
+    "cat": "Combo",
+    "price": 199000,
+    "meta": "6 khóa học",
+    "img": "img/Combo-6-khoa-hoc-Vietstock-fhd.webp",
+    "desc": "Giúp bạn hiểu rõ về đầu tư chứng khoán từ chưa biết gì đến thành thạo.",
+    "mods": [
+      "Khóa học chứng khoán cơ bản.",
+      "Khóa học đọc hiểu báo cáo tài chính.",
+      "Khóa học phân tích ngành và dòng tiền.",
+      "Khóa học phân tích và định giá cổ phiếu.",
+      "Khóa học phân tích kỹ thuật nâng cao.",
+      "Khóa học phân tích kỹ thuật ứng dụng."
+    ]
+  },
+  {
+    "slug": "combo-5-khoa-ke-toan",
+    "name": "Combo 5 khóa học Kế toán đầy đủ",
+    "cat": "Combo",
+    "price": 299000,
+    "meta": "5 khóa học",
+    "img": "img/Combo-5-khoa-hoc-ke-toan-fhd.webp",
+    "desc": "Bộ 5 khóa học từ kế toán tổng hợp thực hành trên Misa + Excel đến chuẩn chứng chỉ quốc tế ACCA, giúp bạn tự tin hơn, thành thạo hơn trong ngành kế toán và có lợi rất nhiều cho công việc.",
+    "mods": [
+      "Kế toán tổng hợp thực hành thực tế từ A đến Z trên Misa + Excel.",
+      "Kế toán tổng hợp từ A–Z – ai cũng có thể trở thành kế toán tổng hợp.",
+      "Management Accounting (MA) ACCA – Kế toán quản trị F2.",
+      "Kế toán tài chính – Financial Accounting (F3) ACCA.",
+      "Đào tạo chứng chỉ kế toán quốc tế CertIFR ACCA."
+    ]
+  },
+  {
+    "slug": "combo-4-khoa-hedge-academy",
+    "name": "Combo 4 khóa học – Hedge Academy",
+    "cat": "Combo",
+    "price": 299000,
+    "meta": "4 khóa học",
+    "img": "img/Combo-4-khoa-hoc-Hedge-Academy-fhd.webp",
+    "desc": "Trọn bộ 4 khóa học chuyên sâu về tài chính, nghiệp vụ nguồn vốn ngân hàng, kinh tế vĩ mô và luyện thi CFA Level 1 & 2 từ Hedge Academy.",
+    "mods": [
+      "Treasury Analyst – Hedge Academy 2022 (nghiệp vụ nguồn vốn ngân hàng, risk factors, trái phiếu, phái sinh, báo cáo vĩ mô).",
+      "Macro Economics 2023 – Hedge Academy (lạm phát, tỷ giá, chính sách tiền tệ, hệ thống ngân hàng thương mại).",
+      "CFA Level 1 Online – Hedge 2021 (video, slide, tài liệu và mock test).",
+      "CFA Level 2 Online – Hedge Academy 2023 (chi tiết 10 môn học và mock test)."
+    ]
+  },
+  {
+    "slug": "combo-3-khoa-kolia-phan",
+    "name": "Combo 3 khóa học đầu tư Kolia Phan",
+    "cat": "Combo",
+    "price": 199000,
+    "meta": "3 khóa học",
+    "img": "img/Combo-3-khoa-hoc-Kolia-Phan-fhd.webp",
+    "desc": "Trọn bộ 3 khóa học đầu tư của Kolia Phan từ phân tích vĩ mô, phân tích kỹ thuật đến đầu tư vàng thực chiến.",
+    "mods": [
+      "Khóa 1: Phân tích vĩ mô (tiền mất giá, chu kỳ khủng hoảng 10 năm, chứng khoán, PNJ, bất động sản, vàng, PTKT).",
+      "Khóa 2: Phân tích kỹ thuật (13 bài: chu kỳ, nến Nhật, xu thế, kháng cự, MA, MACD, RSI, Bollinger Bands, Stochastic, Parabolic SAR, mô hình nến, VNINDEX, kinh nghiệm đầu tư).",
+      "Khóa 3: Đầu tư vàng thực chiến (8 bài: báo cáo vàng, phương pháp giao dịch, quản trị rủi ro, giải đáp thắc mắc và tâm lý giao dịch vàng)."
+    ]
+  },
+  {
+    "slug": "forex-fundamentals",
+    "name": "Trade Forex using Fundamentals: A practical guide on charts",
+    "cat": "Forex Quốc Tế",
+    "price": 299000,
+    "meta": "Khóa học quốc tế",
+    "img": "img/forex-fundamentals-fhd.webp",
+    "desc": "Khóa học quốc tế (nội dung tiếng Anh) hướng dẫn thực hành dùng phân tích cơ bản và phân tích liên thị trường ngay trên biểu đồ TradingView để xây dựng lợi thế giao dịch Forex.",
+    "mods": []
+  },
+  {
+    "slug": "thosancophieu",
+    "name": "Thợ Săn Cổ Phiếu 2.0 Cùng Simplize",
+    "cat": "Chứng khoán",
+    "price": 199000,
+    "meta": "Khóa học · Trọn bộ",
+    "img": "img/thosancophieu-fhd.webp",
+    "desc": "Khóa học “Thợ Săn Cổ Phiếu 2.0 Cùng Simplize” được thiết kế bài bản giúp bạn chọn đúng cổ phiếu mạnh, tối ưu danh mục và quản trị rủi ro thông minh.",
+    "mods": []
   }
 ];
-
-// Xuất module nếu dùng trong môi trường ES Module / Node.js
-if (typeof module !== "undefined" && module.exports) {
-  module.exports = khoaHocMoi;
-}
