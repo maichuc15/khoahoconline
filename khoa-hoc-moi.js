@@ -1,6 +1,71 @@
-// Học Liệu Số – Danh sách đầy đủ 23 khóa học cập nhật (window.NEWCOURSES)
+// Học Liệu Số – Danh sách đầy đủ 27 khóa học cập nhật (window.NEWCOURSES)
 // Tương thích trực tiếp với index.html (kéo thả ghi đè file khoa-hoc-moi.js trên GitHub).
 window.NEWCOURSES = [
+  {
+    "slug": "combo-5-khoa-price-action-thuc-chien",
+    "name": "Combo 5 khóa Price Action thực chiến",
+    "cat": "Forex",
+    "price": 299000,
+    "meta": "Combo 5 khóa · Forex",
+    "img": "img/Combo-5-khoa-Price-Action-fhd.webp",
+    "desc": "Thành thạo Price Action với combo 5 khóa học cực chất lượng, giúp bạn đọc hành động giá một cách chuyên nghiệp.",
+    "mods": [
+      "1. Nhật Hoài Trader – thực chiến Price Action.",
+      "2. Kiếp Trader (Keylevel) rất hay.",
+      "3. Long Ka Cơ (Keyvolume) dễ dàng xác nhận keyvolume.",
+      "4. Sanjineo đường phố.",
+      "5. Tân Phong Trader – thực chiến Price Action dễ dàng."
+    ]
+  },
+  {
+    "slug": "combo-3-khoa-song-elliott",
+    "name": "Combo 3 khóa về Sóng Elliott",
+    "cat": "Forex",
+    "price": 199000,
+    "meta": "Combo 3 khóa · Forex",
+    "img": "img/Combo-3-khoa-Song-Elliott-fhd.webp",
+    "desc": "Trọn bộ 3 khóa học về Sóng Elliott giúp bạn nắm vững lý thuyết sóng, đếm sóng bắt điểm đảo chiều và kết hợp hiệu quả với Price Action.",
+    "mods": [
+      "1. Elliott của Azinvex.",
+      "2. Elliott của Huy và Nin.",
+      "3. TESEF Elliott của Đặng Nhật Tân.",
+      "Hiểu được sóng Elliott là gì, cách xác định pha sóng chủ và pha sóng điều chỉnh.",
+      "Cách đếm sóng để bắt được điểm đảo chiều của thị trường và nhận biết các mô hình sóng con.",
+      "Áp dụng kiến thức sóng Elliott vào các chiến thuật giao dịch Price Action."
+    ]
+  },
+  {
+    "slug": "phuong-phap-giao-dich-lkc-licking-concept",
+    "name": "Phương pháp giao dịch LKC (Licking Concept)",
+    "cat": "Forex",
+    "price": 299000,
+    "meta": "Trọn bộ · Forex",
+    "img": "img/Phuong-phap-LKC-Licking-Concept-fhd.webp",
+    "desc": "Một hệ thống phân tích giá theo cấu trúc sóng và thanh khoản được cộng đồng trader Việt tin dùng.",
+    "mods": [
+      "1. LKC 1",
+      "2. LKC 2",
+      "3. LKC 3",
+      "4. LKC zoom kín",
+      "Kết hợp cấu trúc thị trường (CHoCH, BOS, swing nhiều cấp), mất cân bằng (IMB), các dạng nến/vùng đặc thù (ISB, OSB, Doji, MCB) và cách lọc điểm vào lệnh theo từng setup."
+    ]
+  },
+  {
+    "slug": "combo-3-khoa-thuc-chien-forex-son-nghe-an",
+    "name": "Combo 3 khóa thực chiến Forex – Sơn Nghệ An",
+    "cat": "Forex",
+    "price": 199000,
+    "meta": "Combo 3 khóa · Forex",
+    "img": "img/Combo-3-khoa-Son-Nghe-An-fhd.webp",
+    "desc": "Full trọn bộ các khóa thực chiến Forex của Sơn Nghệ An giúp bạn đọc hiểu diễn biến thị trường, xác định xu hướng và nâng cao xác suất thắng.",
+    "mods": [
+      "1. SNA 10k",
+      "2. SNA K2",
+      "3. SNA 1.0 K3",
+      "4. SNA + Update",
+      "Đọc, hiểu diễn biến của thị trường; xác định xu hướng và điểm vào lệnh; giao dịch ổn định & tăng xác suất lệnh Win."
+    ]
+  },
   {
     "slug": "combo-12-khoa-azfin-dang-tran-phuc",
     "name": "Combo 12 khóa: tích sản, cổ phiếu giá trị, cổ phiếu ngân hàng – Azfin Đặng Trần Phục",
