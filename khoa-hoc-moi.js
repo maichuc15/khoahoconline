@@ -1,6 +1,58 @@
-// Học Liệu Số – Danh sách đầy đủ 20 khóa học cập nhật (window.NEWCOURSES)
+// Học Liệu Số – Danh sách đầy đủ 23 khóa học cập nhật (window.NEWCOURSES)
 // Tương thích trực tiếp với index.html (kéo thả ghi đè file khoa-hoc-moi.js trên GitHub).
 window.NEWCOURSES = [
+  {
+    "slug": "combo-12-khoa-azfin-dang-tran-phuc",
+    "name": "Combo 12 khóa: tích sản, cổ phiếu giá trị, cổ phiếu ngân hàng – Azfin Đặng Trần Phục",
+    "cat": "Chứng khoán",
+    "price": 199000,
+    "meta": "Combo 12 khóa · Chứng khoán",
+    "img": "img/Azfin-Combo-12-khoa-fhd.webp",
+    "desc": "Trọn bộ 12 khóa học chứng khoán từ A đến Z của Azfin – Đặng Trần Phục, từ cơ bản, đọc bảng giá đến đọc vị cổ phiếu chuyên sâu và tích sản.",
+    "mods": [
+      "1. Đọc Vị Cổ Phiếu Chuyên Sâu",
+      "2. Đọc Vị Cổ Phiếu Cao Cấp",
+      "3. Khóa chinh phục cổ phiếu ngân hàng",
+      "4. Hướng dẫn đầu tư cổ phiếu nhận cổ tức hiệu quả",
+      "5. Hướng dẫn đầu tư nhận cổ tức hiệu quả",
+      "6. Hướng dẫn giao dịch cho nhà đầu tư F0",
+      "7. Những chiến lược đầu tư hiệu quả cho nhà đầu tư F0",
+      "8. Chiến lược tích sản cổ phiếu – chén thánh cho nhà đầu tư F0",
+      "9. Hội thảo chiến lược đầu tư",
+      "10. Hướng dẫn đầu tư chứng khoán cho người mới bắt đầu",
+      "11. Hướng dẫn đọc bảng giá chứng khoán",
+      "12. Khóa học tài chính cá nhân"
+    ]
+  },
+  {
+    "slug": "combo-3-khoa-dau-tu-chung-khoan-quang-dung-dbd",
+    "name": "Combo 3 khóa Đầu tư chứng khoán toàn tập – Quang Dũng DBD",
+    "cat": "Chứng khoán",
+    "price": 149000,
+    "meta": "Combo 3 khóa · Chứng khoán",
+    "img": "img/Quang-Dung-DBD-Combo-3-khoa-fhd.webp",
+    "desc": "Bộ combo 3 khóa đầu tư chứng khoán Quang Dũng DBD: VSA theo dấu dòng tiền lớn, Đầu tư như một nhà vô địch và Xu hướng dòng tiền.",
+    "mods": [
+      "Khóa 1 – Sát Thủ Đầu Tư Chứng Khoán VSA: Đọc dấu chân khối lượng (volume) và giá để theo dấu hành động của nhà đầu tư chuyên nghiệp.",
+      "Khóa 2 – Đầu Tư Như Một Nhà Vô Địch: Kiểm soát cảm xúc, nắm chiến lược trung/dài hạn và lướt sóng tối ưu lợi nhuận với rủi ro thấp.",
+      "Khóa 3 – Xu Hướng Dòng Tiền: Cách gia tăng và giữ lại lợi nhuận, học công thức mua cổ phiếu hiệu quả và quản lý rủi ro từ các nhà đầu tư, quỹ thành công."
+    ]
+  },
+  {
+    "slug": "combo-2-khoa-dau-tu-chung-khoan-co-ban-quang-dung-fpt",
+    "name": "Combo 2 khóa Đầu tư chứng khoán cơ bản – Quang Dũng FPT",
+    "cat": "Chứng khoán",
+    "price": 149000,
+    "meta": "Combo 2 khóa · Chứng khoán",
+    "img": "img/Quang-Dung-FPT-Combo-2-khoa-fhd.webp",
+    "desc": "Combo 2 khóa Đầu tư chứng khoán cơ bản và Zoom Online cùng Quang Dũng FPT, giúp hiểu bản chất thị trường và phân tích báo cáo tài chính doanh nghiệp.",
+    "mods": [
+      "Hiểu cách vận động, bản chất và sự thật của thị trường chứng khoán; đi tìm triết lý đầu tư.",
+      "Đọc hiểu báo cáo tài chính doanh nghiệp và phân tích cấu trúc tài chính.",
+      "Chuyên sâu phân tích báo cáo tài chính để xác định bản chất, điểm mấu chốt khi quyết định đầu tư.",
+      "Thiết kế danh mục đầu tư cá nhân phù hợp."
+    ]
+  },
   {
     "slug": "tu-do-tai-chinh-5-0-minh-xin-chao",
     "name": "Tự Do Tài Chính 5.0 – Minh Xin Chào",
