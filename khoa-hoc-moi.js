@@ -1,7 +1,162 @@
-// Học Liệu Số – Danh sách đầy đủ 32 khóa học cập nhật (window.NEWCOURSES)
-// Đã giữ nguyên nội dung tiếng Anh gốc từ 5 file Word (2.docx–6.docx).
+// Học Liệu Số – Danh sách đầy đủ 37 khóa học cập nhật (window.NEWCOURSES)
+// Đã giữ nguyên nội dung tiếng Anh gốc từ 10 file Word (2.docx–11.docx).
 // Tương thích trực tiếp với index.html (kéo thả ghi đè file khoa-hoc-moi.js trên GitHub).
 window.NEWCOURSES = [
+  {
+    "slug": "gold-trading-masterclass-xauusd",
+    "name": "Gold Trading Masterclass: XAUUSD From Zero to Full Trade",
+    "cat": "Forex Quốc Tế",
+    "price": 199000,
+    "meta": "Khóa học quốc tế",
+    "img": "img/Gold-Trading-Masterclass-XAUUSD-fhd.webp",
+    "desc": "Trade gold step by step: market structure, liquidity, risk management, fundamentals and a complete trading method",
+    "mods": [
+      "Read XAUUSD charts with confidence: identify trend, market structure, break of structure and key levels on any timeframe",
+      "Understand what really moves gold: the US dollar, Fed rates, real yields, inflation, jobs data and geopolitical risk",
+      "Prepare for high-impact news (CPI, NFP, FOMC) and read the market’s reaction in the first minutes after a release",
+      "Calculate pips, lot size, pip value, margin and risk per trade on gold, so every position is sized correctly",
+      "Apply a complete rule-based trading method: SNR levels, liquidity sweeps, engulfing patterns, trendlines and QML",
+      "Build a full trade top-down, from the higher-timeframe story line to a precise entry, using a 5-step entry process",
+      "Use real COMEX futures data: volume, open interest, volume profile, options walls and the COT report",
+      "Know when to trade and when not to: Asia range, London open, New York session, the overlap and DST changes",
+      "Write a personal trading plan, follow a daily routine and keep a trading journal you review weekly and monthly",
+      "Manage fear, greed, FOMO and revenge trading, and learn to think in probabilities like a professional trader"
+    ]
+  },
+  {
+    "slug": "day-trading-forex-crypto-95-winrate",
+    "name": "Day Trading Course in Forex & Crypto With 95% Winning Ratio",
+    "cat": "Forex Quốc Tế",
+    "price": 199000,
+    "meta": "Khóa học quốc tế",
+    "img": "img/Day-Trading-Forex-Crypto-95-Winrate-fhd.webp",
+    "desc": "Complete Trading Course + 5 Best 90% High Winrate Forex , Stocks and Crypto Day Trading strategies . Get Profitable Now.",
+    "mods": [
+      "Understand the core principles of day trading and how it differs from other trading styles",
+      "Learn to read and analyze candlestick charts effectively",
+      "Master key technical concepts, including support, resistance, and trendlines",
+      "Apply Fibonacci retracements and extensions to pinpoint entry and exit points",
+      "Combine Fibonacci tools with other technical indicators for precision trading",
+      "Recognize high-probability zones using Fibonacci clusters",
+      "Understand how institutional activity impacts volume patterns",
+      "Identify breakouts, reversals, and pullbacks using volume indicators",
+      "Identify bullish and bearish divergences to predict market reversals",
+      "Master crossover strategies, such as the Golden Cross and Death Cross.",
+      "Integrate multiple moving averages for multi-timeframe analysis",
+      "Break down markets into impulse and corrective waves.",
+      "Use Fibonacci levels in conjunction with Elliott Waves to refine targets.",
+      "Build effective breakout, mean reversion, and trend-following strategies.",
+      "Recognize and trade market patterns like flags, pennants, and triangles",
+      "Adapt strategies to trending and range-bound market conditions",
+      "Set logical stop-loss levels based on wave structures and market patterns",
+      "Ensure trades have a high risk-to-reward ratio for consistent profitability"
+    ]
+  },
+  {
+    "slug": "forex-day-trading-strategy-mechanical",
+    "name": "Forex Day Trading Strategy - Simple, Mechanical & Profitable",
+    "cat": "Forex Quốc Tế",
+    "price": 199000,
+    "meta": "Khóa học quốc tế",
+    "img": "img/Forex-Day-Trading-Strategy-Mechanical-fhd.webp",
+    "desc": "Smart Money Concepts Forex Course & Day Trading Strategy – No Indicators, One Timeframe, Data-Driven & Precise.",
+    "mods": [
+      "Learn a simple, mechanical and profitable trading strategy",
+      "Learn the Trigger Candle Strategy",
+      "Learn Technical Analysis Concepts",
+      "Complete Theory Lessons",
+      "Complete Practical Exercises",
+      "How to collect data",
+      "How to backtest",
+      "How to forward test",
+      "What it takes to be a consistent day trader"
+    ],
+    "sections": [
+      {
+        "title": "Inside the community, you’ll find:",
+        "items": [
+          "Daily Morning Analysis",
+          "Trade Recaps",
+          "Afternoon Markups",
+          "Zoom Calls",
+          "And a friendly atmosphere",
+          "Automated BOT"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "live-trades-on-gold-double-account",
+    "name": "Live Trades on Gold | Simple Strategy to Double Your Account",
+    "cat": "Forex Quốc Tế",
+    "price": 199000,
+    "meta": "Khóa học quốc tế",
+    "img": "img/Live-Trades-On-Gold-Double-Account-fhd.webp",
+    "desc": "Master Day Trading GOLD With A Professional Trader On A Real Account And Double Your Account in Less Than One Month-2020.",
+    "mods": [
+      "GOLD Market specifications",
+      "A simple strategy to double a trading account in less than one month",
+      "Have a full understanding of a profitable Trading Strategy",
+      "Understand the best entry and exit points to maximize your profit",
+      "How to deal with emotions in live trading",
+      "Identify Risk Management issues related to market positions",
+      "Become familiar with practical trading techniques"
+    ]
+  },
+  {
+    "slug": "forex-candlestick-trading-mastery",
+    "name": "Forex Trading: Candlestick Trading Mastery For Daily Profit",
+    "cat": "Forex Quốc Tế",
+    "price": 199000,
+    "meta": "Khóa học quốc tế",
+    "img": "img/Forex-Candlestick-Trading-Mastery-fhd.webp",
+    "desc": "Technical Analysis For Forex Trading - Master Candlestick Trading Strategies + Become a Ninja Forex Trader in No Time!<br><br>Master How to Trade The Best Performing Candlesticks For Forex Trading With Real World Examples!<br><br>Dedicated Support from the Course Instructors and the Learning Community. 100% Questions Answered Within 24 Hours!",
+    "mods": [],
+    "sections": [
+      {
+        "title": "How to Build a Strong Candlestick Trading Foundation For Forex Trading",
+        "items": [
+          "How to Read & Analyze a Candlestick"
+        ]
+      },
+      {
+        "title": "How to Use Profitable Candlestick Trading Strategies",
+        "items": [
+          "How to Use Technical Indicators Along With Candlesticks"
+        ]
+      },
+      {
+        "title": "How to Trade Single Candlestick Patterns",
+        "items": [
+          "How to Trade Spinning Top Patterns",
+          "How to Trade Doji Patterns",
+          "How to Trade Hammer & Hanging Man Patterns",
+          "How to Trade Inverted Hammer & Shooting Star Patterns",
+          "How to Trade Green & Red Marubozu Patterns"
+        ]
+      },
+      {
+        "title": "How to Trade Double Candlestick Patterns",
+        "items": [
+          "How to Trade Bullish & Bearish Harami Patterns",
+          "How to Trade Bullish & Bearish Engulfing Patterns",
+          "How to Trade Tweezer Top & Bottom Patterns",
+          "How to Trade Falling & Rising Window Patterns",
+          "How to Trade Bullish & Bearish Kicking Patterns",
+          "How to Trade Dark Cloud Cover & Piercing Patterns"
+        ]
+      },
+      {
+        "title": "How to Trade Triple Candlestick Patterns",
+        "items": [
+          "How to Trade Three White Soldiers & Three Black Crows Patterns",
+          "How to Trade Three Inside Up & Down Patterns",
+          "How to Trade Morning Star & Evening Star Patterns",
+          "How to Trade Bullish & Bearish Abandoned Baby Patterns"
+        ]
+      }
+    ]
+  },
   {
     "slug": "day-trading-scalp-strategies-2026",
     "name": "Day Trading: Mastering Scalp Trading Strategies (2026)",
