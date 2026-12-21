@@ -1,6 +1,155 @@
-// Học Liệu Số – Danh sách đầy đủ 27 khóa học cập nhật (window.NEWCOURSES)
+// Học Liệu Số – Danh sách đầy đủ 32 khóa học cập nhật (window.NEWCOURSES)
+// Đã giữ nguyên nội dung tiếng Anh gốc từ 5 file Word (2.docx–6.docx).
 // Tương thích trực tiếp với index.html (kéo thả ghi đè file khoa-hoc-moi.js trên GitHub).
 window.NEWCOURSES = [
+  {
+    "slug": "day-trading-scalp-strategies-2026",
+    "name": "Day Trading: Mastering Scalp Trading Strategies (2026)",
+    "cat": "Forex Quốc Tế",
+    "price": 199000,
+    "meta": "Khóa học quốc tế",
+    "img": "img/Day-Trading-Scalp-Strategies-2026-fhd.webp",
+    "desc": "FYI, scalping is the practice of trading where profit is made by taking advantage of market news and price movements. The idea is to buy and sell within a few minutes without holding on to the positions for too long. The return is small, but over time, the results can be huge!<br><br>Master How to Build a Winning Scalp Trading Strategy & Start Making Quick Profits Daily Scalping The Markets. Real World Examples Included!",
+    "mods": [],
+    "sections": [
+      {
+        "title": "Strong Scalp Trading Foundation",
+        "items": [
+          "Must-Know Scalp Trading Terminology",
+          "How to Perform Multiple Time Frame Analysis",
+          "Trading Psychology",
+          "Risk Management for Scalping"
+        ]
+      },
+      {
+        "title": "Profitable Scalp Trading Strategies",
+        "items": [
+          "Understanding Support and Resistance",
+          "How to Trade Bollinger Bands (BB)",
+          "How to Trade Exponential Moving Averages (EMA)",
+          "How to Trade Moving Average Convergence Divergence (MACD)",
+          "How to Trade Relative Strength Index (RSI)",
+          "How to Trade Stochastic Oscillator (SO)"
+        ]
+      },
+      {
+        "title": "Scalping With Candlestick Patterns",
+        "items": [
+          "How to Read a Japanese Candlestick The Right Way",
+          "How to Trade Hammer and Hanging Man Candlesticks",
+          "How to Trade Inverted Hammer and Shooting Star Candlesticks",
+          "How to Trade Bullish and Bearish Engulfing Candlesticks",
+          "How to Trade Bullish and Bearish Harami Candlesticks",
+          "How to Trade Dark Cloud Cover and Piercing Candlesticks",
+          "How to Trade Morning Star and Evening Star Candlesticks"
+        ]
+      },
+      {
+        "title": "Scalping With Chart Patterns",
+        "items": [
+          "How to Trade Double Top and Bottom",
+          "How to Trade Head and Shoulders",
+          "How to Trade Cup and Handle",
+          "How to Trade Wedges and Triangles",
+          "How to Trade Flags and Pennants"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ftmo-master-class-prop-trading",
+    "name": "FTMO Master Class: Get Funded with Forex Prop Trading Firms",
+    "cat": "Forex Quốc Tế",
+    "price": 199000,
+    "meta": "Khóa học quốc tế",
+    "img": "img/FTMO-Master-Class-Prop-Trading-fhd.webp",
+    "desc": "Forex Trading: Get Funded Quickly - Forex Robot for FTMO - Trading Strategies - Great Forex Indicator & Money Management.<br><br>Are you finding it challenging to pass the FTMO Challenge or any other Forex Prop Trading Firm? Regardless of whether you have already failed or are about to take your first challenge, you are at the right place!<br><br>Welcome to the FTMO Master Class! This course will increase your chances of passing the FTMO Challenge from the first time. And the Verification too!<br><br>This is the best Forex course for beginners to learn how to pass any Forex Prop Trading Firm challenge, and during the course, you will see the whole process with the most popular firm - FTMO.",
+    "mods": [
+      "You will gain the confidence required to pass the FTMO Challenge",
+      "Learn how to trade Forex with ready-to-use Strategies",
+      "Learn how to avoid emotions in trading and follow fixed rules",
+      "You will go from absolute beginners to advanced traders",
+      "Learn how to pass the FTMO Challange with just 2 trades",
+      "Use Ready-to-use FTMO Robot suitable with the trading objectives",
+      "Use a fantastic Forex Indicator to identify the best move of the day",
+      "Learn to achieve consistent results over time",
+      "Where to place safe Stop Loss and realistic Take Profit"
+    ]
+  },
+  {
+    "slug": "metatrader-5-mt5-pro",
+    "name": "Metatrader 5 - Step by step to becoming an MT5 pro",
+    "cat": "Forex Quốc Tế",
+    "price": 199000,
+    "meta": "Khóa học quốc tế",
+    "img": "img/MetaTrader-5-MT5-Pro-fhd.webp",
+    "desc": "Everything you need to know to trade with MetaTrader 5 (MT5).<br><br>Welcome to our comprehensive MetaTrader 5 (MT5) course!<br><br>This course is aimed at both beginners who want to take their first steps in trading and advanced traders who want to improve and optimize their skills.",
+    "mods": [
+      "Successful installation and first steps with MetaTrader 5",
+      "Understanding the basics of the MetaTrader 5 platform",
+      "Customize and personalize the user interface for efficient work",
+      "Customize and adapt charts for a better market overview",
+      "Create and use custom templates and layouts",
+      "Place, edit and manage trading orders",
+      "Set and use stop-loss and take-profit orders",
+      "Use trailing stops to maximize profits and minimize losses",
+      "Add and interpret technical indicators",
+      "Learn tips and tricks to use MetaTrader 5 efficiently"
+    ]
+  },
+  {
+    "slug": "forex-trading-like-a-pro-trader",
+    "name": "Forex Trading Course - Learn How To Trade Like A Pro Trader!",
+    "cat": "Forex Quốc Tế",
+    "price": 499000,
+    "meta": "Khóa học quốc tế",
+    "img": "img/Forex-Trading-Like-A-Pro-Trader-fhd.webp",
+    "desc": "Discover The Simple 3-Step Blueprint Which Professional Traders Use To Successfully Trade The Spot Forex Markets.<br><br>Are you tired of being unable to earn consistent profits through forex trading, even after trying out countless forex trading strategies which were \"supposed\" to work?<br><br>Would you like to learn how to become a consistently profitable forex trader by applying the proven risk and money management techniques used by professional traders and hedge funds?<br><br>Then this forex trading course is exactly what you've been looking for!",
+    "mods": [
+      "How To Identify Super Low Risk, High Probability Forex Trade Setups",
+      "How To Practice Sound Risk and Money Management Like A Pro Trader",
+      "How To Think & Act Like The Professional Forex Traders Who Trades For A Living",
+      "How To Develop A Forex Trading Plan Which Will Give You An Unfair Advantage Over the Markets"
+    ],
+    "sections": [
+      {
+        "title": "",
+        "text": "If you’re willing to learn and work hard to practice what you’ve learn with play money in a virtual trading environment until you establish a track record of profitability, before switching to Live Forex Trading, then this book has the potential to transform your financial situation for the better, beyond your wildest dreams and imaginations.",
+        "items": []
+      }
+    ]
+  },
+  {
+    "slug": "forex-20-pip-challenge-blueprint",
+    "name": "forex 20 pip challenge course blue print",
+    "cat": "Forex Quốc Tế",
+    "price": 199000,
+    "meta": "Khóa học quốc tế",
+    "img": "img/Forex-20-Pip-Challenge-Blueprint-fhd.webp",
+    "desc": "Learn how to capture consistent 20 pip trades daily using proven strategies – ideal for beginners & intermediate traders.<br><br>Want to build daily income from Forex trading without stress?<br><br>The 20 Pip Challenge is a powerful trading framework designed to help you earn small, consistent profits every single day with just one quality trade. Whether you trade gold or currency pairs, this course gives you a complete roadmap to master one of the most effective trading models used by pros.<br><br>You don’t need expensive software, signals, or 10 indicators. All you need is a phone, charting app, and the rules of this challenge.<br><br>This challenge has been taken by hundreds of traders in our community, many starting with as little as $20 and growing step by step using pure discipline and skill.",
+    "mods": [],
+    "sections": [
+      {
+        "title": "Who this course is for:",
+        "items": [
+          "Beginner traders who want simple, consistent strategy",
+          "Traders tired of overtrading and inconsistent profits",
+          "Those interested in trading gold (XAUUSD), EURUSD, GBPUSD, and more",
+          "Forex scalpers using 1-minute or 5-minute timeframes",
+          "Anyone interested in financial freedom through trading"
+        ]
+      },
+      {
+        "title": "Bài học:",
+        "items": [
+          "Designed for helping to develop consistency and discipline in market.",
+          "Trading approach by focusing on capturing 20 pip daily.",
+          "To develop mindset strategies risk management and execution.",
+          "To avoid overtrading habit in trading."
+        ]
+      }
+    ]
+  },
   {
     "slug": "combo-5-khoa-price-action-thuc-chien",
     "name": "Combo 5 khóa Price Action thực chiến",
